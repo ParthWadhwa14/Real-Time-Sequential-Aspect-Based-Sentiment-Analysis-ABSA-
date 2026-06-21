@@ -1,0 +1,41 @@
+# ==============================
+# Python & Environments
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# ==============================
+# Massive Data & Embeddings
+# ==============================
+# GitHub blocks files > 100MB. Users must download GloVe themselves.
+glove.6B.*
+*.zip
+*.csv
+
+# ==============================
+# PyTorch Model Artifacts
+# ==============================
+# We ignore the compiled models so the repo stays lightweight.
+# Users will generate these locally by running train.py
+artifacts/
+*.pth
+*.pt
+*.pkl
+
+# ==============================
+# OS & IDE Files
+# ==============================
+.DS_Store
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# ==============================
+# Streamlit & Logs
+# ==============================
+.streamlit/
+*.log

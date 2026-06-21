@@ -1,0 +1,10 @@
+torch 
+pandas
+scikit-learn
+lxml
+jupyter
+nltk
+google-play-scraper
+groq
+dotenv
+streamlit
